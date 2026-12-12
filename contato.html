@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIREPO - Contacto</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a href="index.html" class="logo" aria-label="UNIREPO - Página inicial">
+            <span class="logo-icone" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M32 7 3 18l29 12 29-12L32 7Z"/><path d="M12 27v16c5 7 35 7 40 0V27l-20 8-20-8Z"/><path d="M56 21v18h-5V23l5-2Z"/></svg>
+            </span>
+            <div><span class="logo-nome">UNI<span>REPO</span></span><small>Repositório Universitário</small></div>
+        </a>
+
+        <nav class="menu">
+            <a href="index.html"><i class="fa-solid fa-house"></i> Início</a>
+            <a href="recursos.html"><i class="fa-solid fa-book-open"></i> Recursos</a>
+            <a href="sobre.html"><i class="fa-solid fa-circle-info"></i> Sobre</a>
+            <a href="contato.html" class="ativo"><i class="fa-solid fa-envelope"></i> Contacto</a>
+            <a href="login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i> Entrar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contato-hero">
+            <div>
+                <p class="sobre-eyebrow">Fale connosco</p>
+                <h1>Estamos prontos para ajudar.</h1>
+                <p>Envie-nos dúvidas, sugestões ou informações sobre direitos autorais e apoiaremos a comunidade UNIREPO da melhor forma.</p>
+            </div>
+        </section>
+
+        <section class="contato-secao">
+            <aside class="contato-informacoes">
+                <p class="sobre-eyebrow azul">Informações de contacto</p>
+                <h2>Entre em contacto</h2>
+                <p class="contato-intro">A nossa equipa responde a questões relacionadas com a plataforma, recursos, contas e uso responsável dos conteúdos.</p>
+
+                <div class="contato-lista">
+                    <article>
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <span>Email</span>
+                            <a href="mailto:contacto@unirepo.ac.mz">contacto@unirepo.ac.mz</a>
+                        </div>
+                    </article>
+                    <article>
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <span>Telefone</span>
+                            <a href="tel:+258840000000">+258 84 000 0000</a>
+                        </div>
+                    </article>
+                    <article>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Localização</span>
+                            <p>Maputo, Moçambique</p>
+                        </div>
+                    </article>
+                    <article>
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <span>Horário de atendimento</span>
+                            <p>Segunda a Sexta, 08:00–17:00</p>
+                        </div>
+                    </article>
+                </div>
+            </aside>
+
+            <section class="contato-formulario cartao">
+                <h2>Envie uma mensagem</h2>
+                <p>Preencha os campos abaixo. Responderemos o mais breve possível.</p>
+
+                <form id="form-contato" action="#" method="post">
+                    <div class="duas-colunas">
+                        <div class="grupo-formulario">
+                            <label for="nome">Nome completo *</label>
+                            <input type="text" id="nome" placeholder="Ex.: Maria Silva" required>
+                        </div>
+                        <div class="grupo-formulario">
+                            <label for="email-contato">Email *</label>
+                            <input type="email" id="email-contato" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="duas-colunas">
+                        <div class="grupo-formulario">
+                            <label for="assunto">Assunto *</label>
+                            <select id="assunto" required>
+                                <option value="">Selecione um assunto</option>
+                                <option>Suporte na plataforma</option>
+                                <option>Sugestão</option>
+                                <option>Problema com um recurso</option>
+                                <option>Direitos autorais</option>
+                                <option>Parceria institucional</option>
+                            </select>
+                        </div>
+                        <div class="grupo-formulario">
+                            <label for="instituicao">Instituição</label>
+                            <input type="text" id="instituicao" placeholder="Universidade ou organização">
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea id="mensagem" placeholder="Descreva a sua mensagem..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="botao botao-largo">
+                        <i class="fa-solid fa-paper-plane"></i> Enviar mensagem
+                    </button>
+                    <p class="contato-sucesso" role="status"></p>
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <footer class="rodape" id="contato">
+        UNIREPO © 2026. Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
